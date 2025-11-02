@@ -1,0 +1,177 @@
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: #0f0f0f;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #d9a61f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Intro Section */
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+}
+
+.intro-text {
+  flex: 1;
+  margin-right: 50px;
+}
+
+.intro-text h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.intro-text p {
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.intro-text button {
+  background-color: #d9a61f;
+  color: #000;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.intro-text button:hover {
+  background-color: #c2941a;
+}
+
+.intro-image img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* Contact Section */
+.contact {
+  padding: 60px 100px;
+}
+
+.contact h2 {
+  color: #d9a61f;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.contact input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #d9a61f;
+  border-radius: 25px;
+  background: transparent;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.contact input:focus {
+  border-color: #f1c232;
+  outline: none;
+}
+
+.contact button {
+  background-color: #d9a61f;
+  color: #000;
+  border: none;
+  padding: 12px 40px;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.contact button:hover {
+  background-color: #c2941a;
+}
+
+/* Table Section */
+.table-section {
+  padding: 60px 100px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+th, td {
+  border: 1px solid #d9a61f;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #1a1a1a;
+  color: #d9a61f;
+}
+
+tfoot td {
+  background-color: #d9a61f;
+  color: #000;
+  font-weight: 600;
+}
